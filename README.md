@@ -41,7 +41,7 @@ A modern, real-time Fitness Tracker mobile application built to track daily phys
 ### 3. Edit Daily Goal (`edit.png`)
 
 <p align="center">
-  <img src="screenshots/edit.png" width="300" alt="Edit Daily Goal"/>
+  <img src="screenshots/edit.jpg" width="300" alt="Edit Daily Goal"/>
 </p>
 
 * **Description:** 
